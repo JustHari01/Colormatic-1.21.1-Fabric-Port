@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "colormatic",
+  "version": "${version}",
+  "name": "Colormatic (UNOFFICIAL)",
+  "description": "Resource-pack color customization, ported to Fabric 1.21.1.",
+  "authors": [
+    "kwerti"
+  ],
+  "contributors": [
+    "Hambaka (Chinese Simplified localization)",
+    "Madis0 (Estonian localization)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/JustHari01/Colormatic-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Colormatic-1.21.1-Fabric-Port/issues",
+    "sources": "https://github.com/JustHari01/Colormatic-1.21.1-Fabric-Port"
+  },
+  "license": "LGPL-3.0-or-later",
+  "icon": "assets/colormatic/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.kvverti.colormatic.Colormatic"
+    ],
+    "modmenu": [
+      "io.github.kvverti.colormatic.ColormaticModMenu"
+    ]
+  },
+  "mixins": [
+    "colormatic.mixins.json",
+    "colormatic.fapi.mixins.json",
+    "colormatic.sodium.mixins.json"
+  ],
+  "accessWidener": "colormatic.accesswidener",
+  "depends": {
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.16.10",
+    "fabric-resource-loader-v0": ">=0.4"
+  },
+  "recommends": {
+    "quilt_loader": "*",
+    "modmenu": "^11.0.0"
+  },
+  "suggests": {
+    "flamingo": "*"
+  },
+  "breaks": {
+    "optifabric": "*"
+  }
+}
